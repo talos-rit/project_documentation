@@ -122,6 +122,7 @@ At ~4pm, Bingo stopped working. We're currently not entirely sure of the cause, 
 
 **UPDATE:** On Monday, 2026-11-23, I was able to get Bingo working. The fix was to plug in the serial cable. Our best guess is that it simply got loose, perhaps from someone bumping into the cart at Makerfaire, causing the occasional jog prompt to get lost. Operator did not have a way to recover from even just one lost prompt, so it would simply stop working and not recover until Operator is restarted, potentially also needing a controller restart if it's in a jog prompt mode so that their state machines match.
 
-An alternative explanation would be that it's simply due to the long nature of the Faire; something overheated after the first 7+ hours of running causing just the right thing to break for the most mysterious, incomprehensible bug possible. But unfortunately the serial link seems more likely.
+An alternative explanation would be that it's simply due to the long nature of the Faire; something overheated after the first 7+ hours of running causing just the right thing to break for the most mysterious, incomprehensible bug possible. But 
+unfortunately the serial link seems more likely.
 
 In our defense, it'd been a long day for all of us.
